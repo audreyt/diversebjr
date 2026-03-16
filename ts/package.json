@@ -1,0 +1,13 @@
+{
+  "name": "diversebjr",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/diversebjr.ts",
+  "scripts": {
+    "test": "bun test",
+    "example": "bun run examples/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
